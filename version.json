@@ -1,5 +1,6 @@
 {
-  "version": "2.1",
-  "versionCode": 210,
-  "apk": "https://raw.githubusercontent.com/metolgoury/la-app-del-pinatero/main/La-App-del-Pinatero.apk"
+  "version": "2.2",
+  "versionCode": 220,
+  "apk": "https://raw.githubusercontent.com/metolgoury/la-app-del-pinatero/main/La-App-del-Pinatero.apk",
+  "sha256": "28ca4b3f88f55bc02b077a12d5912fc5b8190725dd160fe9c52409a33a3793ce"
 }
